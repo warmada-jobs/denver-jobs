@@ -1,10 +1,10 @@
 # Denver Jobs
 
-Open roles in Denver: 62 roles at 25 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=denver).** Last updated 2026-11-27.
+Open roles in Denver: 60 roles at 24 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=denver).** Last updated 2026-11-28.
 
-All 62 are listed below. Browse the newest on [warmada.com/jobs/denver](https://warmada.com/jobs/denver?utm_source=github&utm_medium=list&utm_campaign=denver).
+All 60 are listed below. Browse the newest on [warmada.com/jobs/denver](https://warmada.com/jobs/denver?utm_source=github&utm_medium=list&utm_campaign=denver).
 
-**By role:** Software Engineering (7) · Data (1) · Product Management (1) · Design (1) · Marketing (3) · Sales (8) · Customer Success (4) · Operations (6) · Finance (3) · HR & Recruiting (2) · Legal & Compliance (3) · Other (23)
+**By role:** Software Engineering (7) · Data (1) · Product Management (1) · Design (1) · Marketing (3) · Sales (8) · Customer Success (2) · Operations (6) · Finance (3) · HR & Recruiting (2) · Legal & Compliance (3) · Other (23)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever and Workday every day and keeps the postings that name a US location. A role is on this list when its posting names Denver. The section comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
@@ -61,14 +61,12 @@ A bad listing? Email hello@warmada.com with the link.
 | [Homebase](https://warmada.com/companies/homebase?utm_source=github&utm_medium=list&utm_campaign=denver) | Senior Account Executive | Denver | Nov 17 | [Apply](https://jobs.ashbyhq.com/homebase/832746bc-8e38-48b5-971a-7ef24db20593) · [Find the hiring manager](https://warmada.com/job/homebase-senior-account-executive-254e07f3-5bd0-4753-8906-3db3c646f327?utm_source=github&utm_medium=list&utm_campaign=denver) |
 | [2020 Companies, Inc.](https://warmada.com/companies/2020-companies-inc?utm_source=github&utm_medium=list&utm_campaign=denver) | Intel Field Sales Manager | Denver, CO | Nov 17 | [Apply](https://2020companies.wd1.myworkdayjobs.com/External_Careers/job/Denver-CO/Intel-Field-Sales-Manager_REQ_116916) · [Find the hiring manager](https://warmada.com/job/2020-companies-inc-intel-field-sales-manager-cedd488e-e93b-437b-a370-f19a9dbddd3f?utm_source=github&utm_medium=list&utm_campaign=denver) |
 
-## Customer Success (4)
+## Customer Success (2)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
 | [Intellistack](https://warmada.com/companies/intellistack?utm_source=github&utm_medium=list&utm_campaign=denver) | Customer Success Manager | Denver, CO | Nov 18 | [Apply](https://jobs.ashbyhq.com/Intellistack/79d16760-cce4-4c19-9a40-cdd528c54ca3) · [Find the hiring manager](https://warmada.com/job/intellistack-customer-success-manager-b62fcc05-00d7-4404-87dd-f0cc3fb3f289?utm_source=github&utm_medium=list&utm_campaign=denver) |
 | Guild | Implementation Manager, Employer Partners | Denver, CO, United States; United States | Nov 18 | [Apply](https://www.guild.com/open-positions-at-guild?gh_jid=8395830) · [Find the hiring manager](https://warmada.com/job/guild-implementation-manager-employer-partners-be75c878-99dc-48ed-8697-b3eaea5c4202?utm_source=github&utm_medium=list&utm_campaign=denver) |
-| [Envoy](https://warmada.com/companies/envoy?utm_source=github&utm_medium=list&utm_campaign=denver) | Mid Market Customer Success Manager | Denver, CO | Nov 13 | [Apply](https://jobs.ashbyhq.com/Envoy/20b5e079-c742-425b-b8ac-5ed47f595b2b) · [Find the hiring manager](https://warmada.com/job/envoy-mid-market-customer-success-manager-8d1e14fc-1b19-4f06-8312-86e7973b2bfc?utm_source=github&utm_medium=list&utm_campaign=denver) |
-| [Envoy](https://warmada.com/companies/envoy?utm_source=github&utm_medium=list&utm_campaign=denver) | Scale Customer Success Manager | Denver, CO | Nov 13 | [Apply](https://jobs.ashbyhq.com/Envoy/2c1f82d3-3c1b-4722-8b62-406c408ecf68) · [Find the hiring manager](https://warmada.com/job/envoy-scale-customer-success-manager-e0531c65-e4b2-470f-b221-781d5a3b2d6d?utm_source=github&utm_medium=list&utm_campaign=denver) |
 
 ## Operations (6)
 
