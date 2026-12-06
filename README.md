@@ -1,6 +1,6 @@
 # Denver Jobs
 
-Open roles in Denver: 62 roles at 31 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=denver).** Last updated 2026-12-05.
+Open roles in Denver: 62 roles at 31 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=denver).** Last updated 2026-12-06.
 
 All 62 are listed below. Browse the newest on [warmada.com/jobs/denver](https://warmada.com/jobs/denver?utm_source=github&utm_medium=list&utm_campaign=denver).
 
